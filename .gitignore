@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+*.js.map
+*.d.ts.map
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Session / auth tokens — NEVER commit these
+.tokens/
+**/*.pickle
+**/*.json.token
+robinhood*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Scratch / fix scripts
+fix.js
